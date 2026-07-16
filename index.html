@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaCloud — Cloud Solutions for Growing Teams</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header / Navbar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <img src="images/logo.svg" alt="NovaCloud logo">
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <span class="badge">Hosted on AWS S3 ☁️</span>
+        <h1>Deploy your ideas <span class="highlight">faster</span> in the cloud</h1>
+        <p>NovaCloud helps small teams launch scalable, reliable, and secure
+           websites without the infrastructure headache. Build once, deploy
+           anywhere.</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="ctaBtn">Get Started</button>
+          <a href="#features" class="btn btn-outline">Learn More</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="images/hero.svg" alt="Cloud infrastructure illustration">
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features" id="features">
+    <div class="container">
+      <h2 class="section-title">Why choose NovaCloud</h2>
+      <p class="section-subtitle">Everything you need to go from code to production.</p>
+
+      <div class="feature-grid">
+        <div class="feature-card">
+          <img src="images/feature1.svg" alt="Fast deployment icon">
+          <h3>Lightning-fast Deploys</h3>
+          <p>Push your static site to S3 and serve it globally through CloudFront in minutes.</p>
+        </div>
+        <div class="feature-card">
+          <img src="images/feature2.svg" alt="Analytics icon">
+          <h3>Simple Dashboards</h3>
+          <p>Track visits, performance, and uptime with clean, easy-to-read reports.</p>
+        </div>
+        <div class="feature-card">
+          <img src="images/feature3.svg" alt="Security icon">
+          <h3>Secure by Default</h3>
+          <p>HTTPS, IAM policies, and bucket permissions configured the right way from day one.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About / Stats Section -->
+  <section class="about" id="about">
+    <div class="container about-inner">
+      <div class="stats">
+        <div class="stat">
+          <h3 id="statUsers">0</h3>
+          <p>Happy Users</p>
+        </div>
+        <div class="stat">
+          <h3 id="statSites">0</h3>
+          <p>Sites Hosted</p>
+        </div>
+        <div class="stat">
+          <h3 id="statUptime">0</h3>
+          <p>% Uptime</p>
+        </div>
+      </div>
+      <div class="about-text">
+        <h2>Built for developers who ship</h2>
+        <p>Whether you're hosting a portfolio, a landing page, or a small
+           business site, NovaCloud's guides make AWS approachable — no prior
+           cloud experience required.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2 class="section-title">Get in touch</h2>
+      <p class="section-subtitle">Have a question? Send us a message.</p>
+
+      <form id="contactForm" class="contact-form">
+        <div class="form-row">
+          <input type="text" id="name" placeholder="Your name" required>
+          <input type="email" id="email" placeholder="Your email" required>
+        </div>
+        <textarea id="message" rows="5" placeholder="Your message" required></textarea>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <p id="formStatus" class="form-status"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> NovaCloud. All rights reserved.</p>
+      <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
